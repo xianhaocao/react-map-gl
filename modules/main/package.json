@@ -16,6 +16,11 @@
   "license": "MIT",
   "type": "module",
   "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.js"
+    },
     "./mapbox": {
       "types": "./dist/mapbox.d.ts",
       "require": "./dist/mapbox.cjs",
@@ -34,6 +39,9 @@
   },
   "typesVersions": {
     "*": {
+      "": [
+        "./dist/index.d.ts"
+      ],
       "mapbox": [
         "./dist/mapbox.d.ts"
       ],
