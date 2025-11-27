@@ -75,6 +75,12 @@ export default function createRef(mapInstance: Mapbox): MapRef | null {
       const result = map.queryRenderedFeatures(geometry, options);
       map.transform = tr;
       return result;
+    },
+    // Export map as image
+    exportImage: (options?: {format?: string; quality?: number}) => {
+      const canvas = map.getCanvas();
+      const {format = 'png', quality = 0.92} = options || {};
+      return canvas.toDataURL(`image/${format}`, quality);
     }
   };
 

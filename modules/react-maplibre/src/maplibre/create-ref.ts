@@ -36,7 +36,13 @@ export default function createRef(mapInstance: Maplibre): MapRef | null {
 
   const map = mapInstance.map;
   const result: any = {
-    getMap: () => map
+    getMap: () => map,
+    // Export map as image
+    exportImage: (options?: {format?: string; quality?: number}) => {
+      const canvas = map.getCanvas();
+      const {format = 'png', quality = 0.92} = options || {};
+      return canvas.toDataURL(`image/${format}`, quality);
+    }
   };
 
   for (const key of getMethodNames(map)) {

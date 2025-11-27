@@ -13,6 +13,8 @@ export {Source} from './components/source';
 export {Layer} from './components/layer';
 export {useControl} from './components/use-control';
 export {MapProvider, useMap} from './components/use-map';
+export {GeofenceManager} from './components/geofence-manager';
+export {MarkerHeatmapToggle} from './components/marker-heatmap-toggle';
 
 export type {MapProps} from './components/map';
 export type {MapRef} from './mapbox/create-ref';
@@ -25,6 +27,8 @@ export type {NavigationControlProps} from './components/navigation-control';
 export type {ScaleControlProps} from './components/scale-control';
 export type {SourceProps} from './components/source';
 export type {LayerProps} from './components/layer';
+export type {GeofenceManagerProps} from './components/geofence-manager';
+export type {MarkerHeatmapToggleProps} from './components/marker-heatmap-toggle';
 
 // Types
 export * from './types/common';
